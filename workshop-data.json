@@ -1,6 +1,6 @@
 {
   "app": "Workshop Monitor Teknik",
-  "updatedAt": "2026-11-27T07:44:01.910Z",
+  "updatedAt": "2026-11-30T02:01:10.878Z",
   "technicians": [
     {
       "name": "Supriadi",
@@ -67,22 +67,22 @@
       "notificationNo": "123",
       "department": "Workshop Internal",
       "dateSubmitted": "2026-11-27 14:43",
-      "dateCompleted": "",
+      "dateCompleted": "2026-11-30 09:01",
       "timestamp": 1795765439393,
       "originalPriority": 1,
       "currentPriority": 1,
       "isEdited": false,
       "editNote": "",
-      "status": "active",
-      "activeStartedAt": 1795765441910,
-      "progressPercent": 0,
+      "status": "completed",
+      "activeStartedAt": null,
+      "progressPercent": 100,
       "holdReason": "",
       "holdLogs": [],
       "technician": "Obay Sobari",
       "machines": [],
       "material": "123",
       "drawingImages": [],
-      "elapsedSeconds": 2,
+      "elapsedSeconds": 238628,
       "durationEdited": false,
       "durationLogs": []
     },
@@ -103,7 +103,7 @@
       "isEdited": false,
       "editNote": "",
       "status": "active",
-      "activeStartedAt": 1795765441910,
+      "activeStartedAt": 1796004070877,
       "progressPercent": 0,
       "holdReason": "",
       "holdLogs": [],
@@ -111,7 +111,7 @@
       "machines": [],
       "material": "12",
       "drawingImages": [],
-      "elapsedSeconds": 84245,
+      "elapsedSeconds": 322873,
       "durationEdited": false,
       "durationLogs": []
     },
@@ -194,7 +194,7 @@
       "isEdited": false,
       "editNote": "",
       "status": "active",
-      "activeStartedAt": 1795765441910,
+      "activeStartedAt": 1796004070877,
       "progressPercent": 45,
       "holdReason": "",
       "holdLogs": [],
@@ -214,7 +214,7 @@
           "name": "Drawing_Shaft_Detail_Keyway.png"
         }
       ],
-      "elapsedSeconds": 348924,
+      "elapsedSeconds": 587552,
       "durationEdited": false,
       "durationLogs": []
     },
@@ -362,7 +362,7 @@
       "isEdited": false,
       "editNote": "",
       "status": "active",
-      "activeStartedAt": 1795765441910,
+      "activeStartedAt": 1796004070877,
       "progressPercent": 95,
       "holdReason": "",
       "holdLogs": [],
@@ -372,7 +372,7 @@
         "Mesin Milling 3"
       ],
       "material": "Stainless Steel SUS 304 Tebal 10mm",
-      "elapsedSeconds": 395925,
+      "elapsedSeconds": 634553,
       "durationEdited": false,
       "durationLogs": []
     },
