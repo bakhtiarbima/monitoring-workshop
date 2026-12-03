@@ -1,6 +1,6 @@
 {
   "app": "Workshop Monitor Teknik",
-  "updatedAt": "2026-11-30T02:01:10.878Z",
+  "updatedAt": "2026-12-03T07:17:54.053Z",
   "technicians": [
     {
       "name": "Supriadi",
@@ -56,6 +56,37 @@
   ],
   "workOrders": [
     {
+      "id": "WS-2026-12-03-001",
+      "componentName": "As 1",
+      "qty": 1,
+      "unit": "pcs",
+      "description": "mesin autoloder",
+      "requesterName": "orang 1",
+      "approverName": "orang 1",
+      "isApproved": true,
+      "notificationNo": "12345",
+      "department": "plant 3",
+      "dateSubmitted": "2026-12-03 14:17",
+      "dateCompleted": "",
+      "timestamp": 1796282271533,
+      "originalPriority": 1,
+      "currentPriority": 1,
+      "isEdited": false,
+      "editNote": "",
+      "status": "queued",
+      "activeStartedAt": null,
+      "progressPercent": 0,
+      "holdReason": "",
+      "holdLogs": [],
+      "technician": "",
+      "machines": [],
+      "material": "stell",
+      "drawingImages": [],
+      "elapsedSeconds": 0,
+      "durationEdited": false,
+      "durationLogs": []
+    },
+    {
       "id": "WS-2026-11-27-001",
       "componentName": "cth2",
       "qty": 1,
@@ -103,7 +134,7 @@
       "isEdited": false,
       "editNote": "",
       "status": "active",
-      "activeStartedAt": 1796004070877,
+      "activeStartedAt": 1796282274053,
       "progressPercent": 0,
       "holdReason": "",
       "holdLogs": [],
@@ -111,7 +142,7 @@
       "machines": [],
       "material": "12",
       "drawingImages": [],
-      "elapsedSeconds": 322873,
+      "elapsedSeconds": 601077,
       "durationEdited": false,
       "durationLogs": []
     },
@@ -194,7 +225,7 @@
       "isEdited": false,
       "editNote": "",
       "status": "active",
-      "activeStartedAt": 1796004070877,
+      "activeStartedAt": 1796282274053,
       "progressPercent": 45,
       "holdReason": "",
       "holdLogs": [],
@@ -214,7 +245,7 @@
           "name": "Drawing_Shaft_Detail_Keyway.png"
         }
       ],
-      "elapsedSeconds": 587552,
+      "elapsedSeconds": 865756,
       "durationEdited": false,
       "durationLogs": []
     },
@@ -362,7 +393,7 @@
       "isEdited": false,
       "editNote": "",
       "status": "active",
-      "activeStartedAt": 1796004070877,
+      "activeStartedAt": 1796282274053,
       "progressPercent": 95,
       "holdReason": "",
       "holdLogs": [],
@@ -372,7 +403,7 @@
         "Mesin Milling 3"
       ],
       "material": "Stainless Steel SUS 304 Tebal 10mm",
-      "elapsedSeconds": 634553,
+      "elapsedSeconds": 912757,
       "durationEdited": false,
       "durationLogs": []
     },
