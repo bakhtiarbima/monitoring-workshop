@@ -1,6 +1,6 @@
 {
   "app": "Workshop Monitor Teknik",
-  "updatedAt": "2026-12-03T07:17:54.053Z",
+  "updatedAt": "2026-12-03T08:25:49.071Z",
   "technicians": [
     {
       "name": "Supriadi",
@@ -55,6 +55,40 @@
     "Mesin Laser CNC"
   ],
   "workOrders": [
+    {
+      "id": "WS-2026-12-03-002",
+      "componentName": "as 2",
+      "qty": 2,
+      "unit": "pcs",
+      "description": "mesin mixer",
+      "requesterName": "orang 2",
+      "approverName": "orang 2",
+      "isApproved": true,
+      "notificationNo": "12345",
+      "department": "plant 2",
+      "dateSubmitted": "2026-12-03 15:13",
+      "dateCompleted": "",
+      "timestamp": 1796285592695,
+      "originalPriority": 1,
+      "currentPriority": 1,
+      "isEdited": false,
+      "editNote": "",
+      "status": "queued",
+      "activeStartedAt": null,
+      "progressPercent": 0,
+      "holdReason": "",
+      "holdLogs": [],
+      "technician": "Obay Sobari",
+      "machines": [
+        "Mesin Bubut 2",
+        "Mesin Milling 1"
+      ],
+      "material": "s",
+      "drawingImages": [],
+      "elapsedSeconds": 0,
+      "durationEdited": false,
+      "durationLogs": []
+    },
     {
       "id": "WS-2026-12-03-001",
       "componentName": "As 1",
@@ -127,22 +161,22 @@
       "notificationNo": "12",
       "department": "Workshop Internal",
       "dateSubmitted": "2026-11-26 15:19",
-      "dateCompleted": "",
+      "dateCompleted": "2026-12-03 14:24",
       "timestamp": 1795681195487,
       "originalPriority": 3,
       "currentPriority": 3,
       "isEdited": false,
       "editNote": "",
-      "status": "active",
-      "activeStartedAt": 1796282274053,
-      "progressPercent": 0,
+      "status": "completed",
+      "activeStartedAt": null,
+      "progressPercent": 100,
       "holdReason": "",
       "holdLogs": [],
       "technician": "Rashif Muttaqim",
       "machines": [],
       "material": "12",
       "drawingImages": [],
-      "elapsedSeconds": 601077,
+      "elapsedSeconds": 601475,
       "durationEdited": false,
       "durationLogs": []
     },
@@ -225,7 +259,7 @@
       "isEdited": false,
       "editNote": "",
       "status": "active",
-      "activeStartedAt": 1796282274053,
+      "activeStartedAt": 1796286349071,
       "progressPercent": 45,
       "holdReason": "",
       "holdLogs": [],
@@ -245,7 +279,7 @@
           "name": "Drawing_Shaft_Detail_Keyway.png"
         }
       ],
-      "elapsedSeconds": 865756,
+      "elapsedSeconds": 869831,
       "durationEdited": false,
       "durationLogs": []
     },
@@ -393,7 +427,7 @@
       "isEdited": false,
       "editNote": "",
       "status": "active",
-      "activeStartedAt": 1796282274053,
+      "activeStartedAt": 1796286349071,
       "progressPercent": 95,
       "holdReason": "",
       "holdLogs": [],
@@ -403,7 +437,7 @@
         "Mesin Milling 3"
       ],
       "material": "Stainless Steel SUS 304 Tebal 10mm",
-      "elapsedSeconds": 912757,
+      "elapsedSeconds": 916832,
       "durationEdited": false,
       "durationLogs": []
     },
